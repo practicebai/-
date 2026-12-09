@@ -1,0 +1,56 @@
+# Generative Recommendation Pipeline - Python Dependencies
+#
+# To install CPU-only PyTorch (required for this project), run:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install the remaining dependencies with:
+#   pip install -r requirements.txt
+#
+# Alternatively, install everything in one step:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
+
+# =============================================================================
+# 1. Core dependencies
+# =============================================================================
+
+# Deep learning framework (CPU-only build, no CUDA needed)
+# Pinned to CPU wheel; install with: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+
+# Fundamental package for numerical operations (tensors, arrays, linear algebra)
+numpy>=1.24.0
+
+# Progress bars for training loops and data processing
+tqdm>=4.65.0
+
+# =============================================================================
+# 2. Data processing
+# =============================================================================
+
+# Data loading, manipulation, and preprocessing (CSV/Parquet I/O, feature transforms)
+pandas>=2.0.0
+
+# =============================================================================
+# 3. Metrics and evaluation
+# =============================================================================
+
+# Metrics (NDCG, Hit Rate), t-SNE for embedding visualization, train/test splits
+scikit-learn>=1.3.0
+
+# Efficient similarity search -- used for baseline methods (e.g., item-KNN)
+# and candidate retrieval during evaluation
+faiss-cpu>=1.7.4
+
+# =============================================================================
+# 4. Visualization
+# =============================================================================
+
+# Plotting library for t-SNE scatter plots, loss curves, and evaluation charts
+matplotlib>=3.7.0
+
+# =============================================================================
+# 5. Optional dependencies
+# =============================================================================
+
+# Enhanced visualization (better color palettes, statistical plots) -- not required to run pipeline
+seaborn>=0.12.0  # optional
